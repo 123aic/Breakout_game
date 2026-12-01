@@ -48,7 +48,7 @@ public class BatBehaviour : MonoBehaviour
     public void ResetScore()
     {
         score = 0;
-        scoreText.text = "Your Score is... -  0";
+        scoreText.text = "Your Score is... - 0";
 
         brickGenerator.ResetBricks();
     }

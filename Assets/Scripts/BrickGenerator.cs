@@ -51,7 +51,7 @@ public class BrickGenerator : MonoBehaviour
             bricksGenerated = true;
         }
 
-        // Reset every time another 3 points are earned
+        // Reset every time another 28 points are earned
         if (scoreManager.GetScore() >= nextResetScore)
         {
             THESOURCE.PlayOneShot(HOORAY);
